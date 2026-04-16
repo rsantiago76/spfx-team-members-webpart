@@ -1,0 +1,74 @@
+.teamMembers {
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #323130;
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #edebe9;
+  border-radius: 8px;
+  padding: 16px;
+  width: 280px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 700;
+  font-size: 18px;
+  flex-shrink: 0;
+  margin-right: 12px;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.name {
+  font-weight: 600;
+  font-size: 14px;
+  color: #323130;
+}
+
+.role {
+  font-size: 13px;
+  color: #605e5c;
+}
+
+.department {
+  font-size: 12px;
+  color: #8a8886;
+}
+
+.email {
+  font-size: 12px;
+  color: #0078d4;
+  text-decoration: none;
+}
+
+.email:hover {
+  text-decoration: underline;
+}

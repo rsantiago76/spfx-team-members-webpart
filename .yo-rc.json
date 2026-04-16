@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.4",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.12.0"
+    },
+    "version": "1.18.2",
+    "libraryName": "team-members-webpart",
+    "libraryId": "0d916c3f-e7f8-40d8-8536-761bf4129c12",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "team-members-webpart",
+    "solutionShortDescription": "team-members-webpart description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

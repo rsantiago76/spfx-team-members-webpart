@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "team-members-webpart-client-side-solution",
+    "id": "0d916c3f-e7f8-40d8-8536-761bf4129c12",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.18.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "team-members-webpart description"
+      },
+      "longDescription": {
+        "default": "team-members-webpart description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "team-members-webpart Feature",
+        "description": "The feature that activates elements of the team-members-webpart solution.",
+        "id": "4bb20ccd-5682-425b-a2c0-1bf9880f0bfb",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/team-members-webpart.sppkg"
+  }
+}
